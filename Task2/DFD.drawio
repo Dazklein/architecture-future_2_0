@@ -1,0 +1,221 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="jrfS1VUQF7vB7AiAOvb0">
+    <mxGraphModel dx="1722" dy="1002" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-24" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#82b366;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#d5e8d4;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-1" target="MExJ07qu_TEQ4uFt64tg-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-30" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#dae8fc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-1" target="MExJ07qu_TEQ4uFt64tg-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-38" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-1" target="MExJ07qu_TEQ4uFt64tg-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-39" value="Сохранение обезличенных&lt;div&gt;результатов для&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;дообучения&lt;/span&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-38">
+          <mxGeometry x="0.1471" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-1" value="&lt;div&gt;ИИ сервисы&lt;/div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;AI Python&lt;/span&gt;" style="html=1;dashed=0;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="480" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;curved=0;jumpStyle=arc;fillColor=#d5e8d4;strokeColor=#82b366;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-7" target="MExJ07qu_TEQ4uFt64tg-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="185" />
+              <mxPoint x="490" y="260" />
+              <mxPoint x="539" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-15" value="Получение снимка" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-14">
+          <mxGeometry x="-0.2823" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-17" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-2" target="MExJ07qu_TEQ4uFt64tg-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-18" value="Сохранение мед. информации&lt;div&gt;Сохранение рентген снимков&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-17">
+          <mxGeometry x="-0.0889" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-2" value="Мед. сервисы" style="html=1;dashed=0;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="535" y="50" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-32" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.995;entryY=0.395;entryDx=0;entryDy=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;entryPerimeter=0;fillColor=#dae8fc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-3" target="MExJ07qu_TEQ4uFt64tg-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-33" value="Запрос на анализ&lt;div&gt;кредитной истории&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-32">
+          <mxGeometry x="-0.0474" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-40" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-3" target="MExJ07qu_TEQ4uFt64tg-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-42" value="Чтение / Запись" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-40">
+          <mxGeometry x="-0.1005" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-3" value="Финтех&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;Сервис кредитования&lt;/span&gt;&lt;/div&gt;" style="html=1;dashed=0;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="830" y="230" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-43" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#b85450;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#f8cecc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-4" target="MExJ07qu_TEQ4uFt64tg-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-50" value="Отправка запроса&lt;div&gt;на анализ&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-43">
+          <mxGeometry x="0.0074" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-44" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-4" target="MExJ07qu_TEQ4uFt64tg-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-45" value="Сохранение истории /&lt;div&gt;сформированных документов&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-44">
+          <mxGeometry x="-0.1238" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-4" value="Внутр сервисы" style="html=1;dashed=0;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="910" y="600" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-25" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.026;entryY=0.349;entryDx=0;entryDy=0;strokeColor=#82b366;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#d5e8d4;entryPerimeter=0;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-6" target="MExJ07qu_TEQ4uFt64tg-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="290" />
+              <mxPoint x="480" y="290" />
+              <mxPoint x="480" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-27" value="Отправка&lt;div&gt;результата&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-25">
+          <mxGeometry x="-0.2447" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-6" value="Обработка рентген снимков ИИ" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;strokeColor=#2E8B11;" vertex="1" parent="1">
+          <mxGeometry x="200" y="330" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-7" value="Хранилище мед. сервисов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="170" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-8" value="Хранилище ИИ сервисов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="410" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-9" value="Хранилище финтех сервисов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="815" y="343" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-10" value="Хранилище внутренних сервисов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="895" y="720" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-11" value="Анализ ИИ доступности кредитования клиента" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;strokeColor=#409FFF;" vertex="1" parent="1">
+          <mxGeometry x="200" y="580" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-48" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#b85450;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#f8cecc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-13" target="MExJ07qu_TEQ4uFt64tg-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-49" value="Получение результата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-48">
+          <mxGeometry x="0.114" y="1" relative="1" as="geometry">
+            <mxPoint x="-21" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-13" value="Анализ отчетности (анализ конверсии и тп)" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;strokeColor=#BE311D;" vertex="1" parent="1">
+          <mxGeometry x="750" y="480" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-22" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.056;exitY=0.728;exitDx=0;exitDy=0;strokeColor=#82b366;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fillColor=#d5e8d4;exitPerimeter=0;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-21" target="MExJ07qu_TEQ4uFt64tg-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="350" y="375" />
+              <mxPoint x="350" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-23" value="Получение данных&lt;div&gt;о снимке&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-22">
+          <mxGeometry x="-0.0381" y="1" relative="1" as="geometry">
+            <mxPoint x="39" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-28" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#82b366;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#d5e8d4;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-21" target="MExJ07qu_TEQ4uFt64tg-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-29" value="Получение&lt;div&gt;результата&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-28">
+          <mxGeometry x="0.0243" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-31" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#dae8fc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-21" target="MExJ07qu_TEQ4uFt64tg-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="539" y="518" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-34" value="Получение данных о&lt;div&gt;кредитной истории&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-31">
+          <mxGeometry x="-0.1501" y="-2" relative="1" as="geometry">
+            <mxPoint x="-71" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-37" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.964;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;exitPerimeter=0;fillColor=#dae8fc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-21" target="MExJ07qu_TEQ4uFt64tg-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-41" value="Получение результата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-37">
+          <mxGeometry x="-0.0176" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-51" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#b85450;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;startArrow=classic;startFill=1;fillColor=#f8cecc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-21" target="MExJ07qu_TEQ4uFt64tg-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-52" value="Получение&lt;div&gt;метрик&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-51">
+          <mxGeometry x="0.0715" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-53" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#b85450;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;startArrow=classic;startFill=1;fillColor=#f8cecc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-21" target="MExJ07qu_TEQ4uFt64tg-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="390" />
+              <mxPoint x="670" y="420" />
+              <mxPoint x="880" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-54" value="Получение метрик" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-53">
+          <mxGeometry x="0.0715" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-21" value="&lt;div&gt;Взаимодействие с сервисом метаданных&lt;/div&gt;&lt;b&gt;DataHub Metadata Service&lt;/b&gt;&lt;br&gt;Push / Pull" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="520" y="280" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-35" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.385;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;fillColor=#dae8fc;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-11" target="MExJ07qu_TEQ4uFt64tg-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-36" value="Отправка результата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-35">
+          <mxGeometry x="-0.6032" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-46" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=0;rounded=1;jumpStyle=arc;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#b85450;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;entryX=0.662;entryY=0.969;entryDx=0;entryDy=0;fillColor=#f8cecc;entryPerimeter=0;" edge="1" parent="1" source="MExJ07qu_TEQ4uFt64tg-13" target="MExJ07qu_TEQ4uFt64tg-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="606" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MExJ07qu_TEQ4uFt64tg-47" value="Запрос/Получение&lt;div&gt;метрик и прочих&lt;/div&gt;&lt;div&gt;данных&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" vertex="1" connectable="0" parent="MExJ07qu_TEQ4uFt64tg-46">
+          <mxGeometry x="-0.524" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

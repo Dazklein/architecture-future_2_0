@@ -1,0 +1,1 @@
+public_key = "/home/dazklein/.ssh/id_rsa.pub"
