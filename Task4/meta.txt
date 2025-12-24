@@ -1,0 +1,7 @@
+users:
+  - name: test-usr
+    groups: sudo
+    shell: /bin/bash
+    sudo: 'ALL=(ALL) NOPASSWD:ALL'
+    ssh_authorized_keys:
+      - SHA256:86STdO1VmErRUJ1j0fjzFY7JPK/gHSDo0Cd3ARqhd3A

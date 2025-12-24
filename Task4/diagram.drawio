@@ -1,0 +1,86 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="wH74ElJ78btTK18l82F6">
+    <mxGraphModel dx="2066" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-22" target="KjyDaI0cRqR-7Xutd1yl-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-22" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="350" y="547" width="420" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-1" target="KjyDaI0cRqR-7Xutd1yl-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-13" value="Push/Merge to&lt;div&gt;main branch&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="KjyDaI0cRqR-7Xutd1yl-4">
+          <mxGeometry x="-0.1143" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-1" value="Git-репозиторий" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-3" target="KjyDaI0cRqR-7Xutd1yl-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-3" value="CI/CD" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-5" target="KjyDaI0cRqR-7Xutd1yl-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-12" value="Сохранение&lt;div&gt;артефакта&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="KjyDaI0cRqR-7Xutd1yl-9">
+          <mxGeometry x="-0.11" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-5" target="KjyDaI0cRqR-7Xutd1yl-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-5" value="Сборка образа docker&lt;br&gt;docker build" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="230" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-6" target="KjyDaI0cRqR-7Xutd1yl-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-6" value="Container registry" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-7" target="KjyDaI0cRqR-7Xutd1yl-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-7" value="Запуск тестов" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KjyDaI0cRqR-7Xutd1yl-14" target="KjyDaI0cRqR-7Xutd1yl-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-14" value="&lt;div&gt;Создание инфраструктуры&lt;/div&gt;terraform plan&lt;div&gt;terraform apply&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-16" value="Disk HDD/SSD" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="637" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-17" value="RAM" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="567" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-18" value="CPU" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="567" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-19" value="Network" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="637" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-20" value="Avalability Zone" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="637" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-21" value="VM OS" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="567" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KjyDaI0cRqR-7Xutd1yl-24" value="Деплой приложения" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="767" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
